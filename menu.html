@@ -1,0 +1,50 @@
+<!-- Сайт розроблено Горобець Андрій, група ФЕМП 4-11 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — CoffeeTime</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html">☕ CoffeeTime</a>
+    <div class="nav-links">
+      <a href="index.html">Головна</a>
+      <a href="menu.html">Меню</a>
+      <a href="about.html">Про нас</a>
+      <a href="contacts.html">Контакти</a>
+      <a href="gallery.html">Галерея</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section-title">
+      <p class="subtitle">Меню та калькулятор</p>
+      <h1>Оберіть позиції замовлення</h1>
+      <p>Дані меню збережені у JavaScript як масив об’єктів. Картки меню створюються динамічно, а сума рахується без перезавантаження сторінки.</p>
+    </section>
+
+    <section id="menuList" class="menu-grid"></section>
+
+    <section class="order-box">
+      <h2>Ваше замовлення</h2>
+      <div id="orderDetails" class="order-details">Поки що нічого не обрано.</div>
+
+      <div class="order-summary">
+        <div><span>Кількість позицій:</span><strong id="itemsCount">0</strong></div>
+        <div><span>Загальна сума:</span><strong id="totalPrice">0 грн</strong></div>
+      </div>
+
+      <button class="btn" onclick="clearOrder()">Очистити замовлення</button>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Сайт розроблено Горобець Андрій, група ФЕМП 4-11</strong></p>
+    <p>Навчальний проєкт: сайт кав’ярні з меню та калькулятором замовлення.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!-- Сайт розроблено Горобець Андрій, група ФЕМП 4-11 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — CoffeeTime</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html">☕ CoffeeTime</a>
+    <div class="nav-links">
+      <a href="index.html">Головна</a>
+      <a href="menu.html">Меню</a>
+      <a href="about.html">Про нас</a>
+      <a href="contacts.html">Контакти</a>
+      <a href="gallery.html">Галерея</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section-title">
+      <p class="subtitle">Контакти</p>
+      <h1>Завітайте до CoffeeTime</h1>
+      <p>Це демонстраційні дані для навчального сайту кав’ярні.</p>
+    </section>
+
+    <section class="contact-grid">
+      <article class="info-card">
+        <div class="icon">📍</div>
+        <h3>Адреса</h3>
+        <p>м. Лубни, вул. Центральна, 15</p>
+      </article>
+      <article class="info-card">
+        <div class="icon">🕘</div>
+        <h3>Графік роботи</h3>
+        <p>Понеділок — неділя<br>08:00–21:00</p>
+      </article>
+      <article class="info-card">
+        <div class="icon">📞</div>
+        <h3>Телефон</h3>
+        <p>+380 99 123 45 67</p>
+      </article>
+    </section>
+
+    <section class="contact-form">
+      <h2>Форма відгуку</h2>
+      <p>Форма зроблена для демонстрації інтерфейсу. Дані не надсилаються на сервер.</p>
+      <input type="text" placeholder="Ваше ім’я">
+      <input type="email" placeholder="Ваш email">
+      <textarea placeholder="Ваше повідомлення"></textarea>
+      <button class="btn" onclick="showMessage()">Надіслати</button>
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Сайт розроблено Горобець Андрій, група ФЕМП 4-11</strong></p>
+    <p>Навчальний проєкт: сайт кав’ярні з меню та калькулятором замовлення.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
